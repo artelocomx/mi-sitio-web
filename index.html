@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DTF Smart WEB v2026 - March Update</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              zinc: {
+                750: '#2d2d30',
+                850: '#1f1f22',
+                950: '#0c0c0e',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom Scrollbar for professional look */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #18181b; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #3f3f46; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #52525b; 
+      }
+      
+      /* Transparency Grid Pattern - HIGH CONTRAST (White/Silver) */
+      .transparency-grid {
+        background-color: #ffffff; /* Pure White Base */
+        background-image: 
+          linear-gradient(45deg, #cbd5e1 25%, transparent 25%), 
+          linear-gradient(-45deg, #cbd5e1 25%, transparent 25%), 
+          linear-gradient(45deg, transparent 75%, #cbd5e1 75%), 
+          linear-gradient(-45deg, transparent 75%, #cbd5e1 75%);
+        background-size: 20px 20px;
+        background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "jszip": "https://esm.sh/jszip@3.10.1"
+  }
+}
+</script>
+  <script type="module" crossorigin src="./assets/index-CgSEqDdX.js"></script>
+</head>
+  <body class="bg-zinc-950 text-gray-200 overflow-hidden h-screen w-screen">
+    <div id="root" class="h-full w-full"></div>
+</body>
+</html>
